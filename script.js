@@ -2,13 +2,13 @@
    ✏️ عدّل بياناتك هنا فقط — EDIT YOUR DETAILS HERE ONLY
    ========================================================= */
 const PROFILE = {
-  name: { en: "Your Name", ar: "اسمك هنا" },
-  email: "you@example.com",
-  whatsapp: "96500000000",          // رقمك بالصيغة الدولية بدون + أو أصفار في البداية
-  github: "https://github.com/",
-  linkedin: "https://www.linkedin.com/",
-  upwork: "https://www.upwork.com/",
-  khamsat: "https://khamsat.com/"
+  name: { en: "Abdulrahman Alabdulwahab", ar: "عبدالرحمن العبدالوهاب" },
+  email: "jnaser892@gmail.com",
+  whatsapp: "96594447121",          // رقمك بالصيغة الدولية بدون + أو أصفار في البداية
+  github: "https://github.com/jnaser892-beep",
+  linkedin: "",                     // اتركه فارغًا ليختفي الرابط من الموقع
+  upwork: "",
+  khamsat: ""
 };
 
 /* ---------- Translations ---------- */
@@ -70,10 +70,12 @@ function fillProfile() {
 const waText = encodeURIComponent("Hi! I saw your portfolio and I'd like to discuss a website.");
 document.getElementById("waLink").href = `https://wa.me/${PROFILE.whatsapp}?text=${waText}`;
 document.getElementById("mailLink").href = `mailto:${PROFILE.email}`;
-document.getElementById("githubLink").href = PROFILE.github;
-document.getElementById("linkedinLink").href = PROFILE.linkedin;
-document.getElementById("upworkLink").href = PROFILE.upwork;
-document.getElementById("khamsatLink").href = PROFILE.khamsat;
+// روابط الحسابات: الرابط الفارغ يختفي من الصفحة
+["github", "linkedin", "upwork", "khamsat"].forEach(key => {
+  const el = document.getElementById(key + "Link");
+  if (PROFILE[key]) el.href = PROFILE[key];
+  else el.remove();
+});
 
 /* ---------- Language switch ---------- */
 function applyLang() {
