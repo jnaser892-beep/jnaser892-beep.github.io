@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم سُفرة | مذاق البيت بلمسة عصرية</title>
+  <meta name="description" content="مطعم سُفرة - أطباق خليجية وعربية طازجة يوميًا. احجز طاولتك أو اطلب عبر واتساب.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="logo">سُفرة<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="فتح القائمة">☰</button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#menu">القائمة</a>
+        <a href="#about">من نحن</a>
+        <a href="#reviews">آراء العملاء</a>
+        <a href="#booking" class="btn btn--small">احجز طاولة</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- البطل -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="badge">🔥 خصم 20% على الطلب الأول</span>
+        <h1>مذاق البيت<br><span class="accent">بلمسة عصرية</span></h1>
+        <p>أطباق خليجية وعربية تُحضّر طازجة كل يوم بأجود المكونات. تناول عندنا أو اطلب إلى بابك.</p>
+        <div class="hero__cta">
+          <a href="#booking" class="btn">احجز طاولتك</a>
+          <a href="#menu" class="btn btn--ghost">تصفح القائمة</a>
+        </div>
+        <div class="stats">
+          <div><strong data-count="12000">0</strong><span>عميل سعيد</span></div>
+          <div><strong data-count="45">0</strong><span>طبق مميز</span></div>
+          <div><strong>4.9★</strong><span>تقييم العملاء</span></div>
+        </div>
+      </div>
+      <div class="hero__img" role="img" aria-label="طبق مجبوس"></div>
+    </div>
+  </section>
+
+  <!-- القائمة -->
+  <section class="section" id="menu">
+    <div class="container">
+      <h2 class="section__title">أشهر أطباقنا</h2>
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-filter="all">الكل</button>
+        <button class="tab" data-filter="main">رئيسية</button>
+        <button class="tab" data-filter="grill">مشاوي</button>
+        <button class="tab" data-filter="dessert">حلويات</button>
+      </div>
+      <div class="grid" id="menuGrid">
+        <article class="card" data-cat="main"><div class="card__emoji">🍛</div><h3>مجبوس دجاج</h3><p>أرز بسمتي مع بهارات خليجية ودجاج متبّل</p><span class="price">3.500 د.ك</span></article>
+        <article class="card" data-cat="main"><div class="card__emoji">🍲</div><h3>مرقوق لحم</h3><p>خضار موسمية مع لحم طري وعجينة رقيقة</p><span class="price">4.250 د.ك</span></article>
+        <article class="card" data-cat="grill"><div class="card__emoji">🍢</div><h3>مشاوي مشكلة</h3><p>كباب، شيش طاووق، وتكة لحم مع خبز تنور</p><span class="price">5.750 د.ك</span></article>
+        <article class="card" data-cat="grill"><div class="card__emoji">🐟</div><h3>زبيدي مشوي</h3><p>سمك طازج مشوي على الفحم مع صلصة الدقوس</p><span class="price">6.000 د.ك</span></article>
+        <article class="card" data-cat="dessert"><div class="card__emoji">🍮</div><h3>لقيمات</h3><p>مقرمشة من الخارج مع دبس التمر والسمسم</p><span class="price">1.500 د.ك</span></article>
+        <article class="card" data-cat="dessert"><div class="card__emoji">🥮</div><h3>كنافة بالقشطة</h3><p>كنافة ساخنة بالقشطة الطازجة والفستق</p><span class="price">2.250 د.ك</span></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- من نحن -->
+  <section class="section section--alt" id="about">
+    <div class="container about">
+      <div>
+        <h2 class="section__title section__title--start">لماذا سُفرة؟</h2>
+        <ul class="features">
+          <li><span>🥬</span><div><strong>مكونات طازجة يوميًا</strong><p>نشتري الخضار واللحوم كل صباح.</p></div></li>
+          <li><span>👨‍🍳</span><div><strong>طهاة بخبرة</strong><p>وصفات أصيلة تُحضّر بحب.</p></div></li>
+          <li><span>🚚</span><div><strong>توصيل خلال 40 دقيقة</strong><p>لجميع مناطق المدينة.</p></div></li>
+        </ul>
+      </div>
+      <div class="about__box">
+        <h3>ساعات العمل</h3>
+        <p>السبت – الخميس: 12 ظهرًا – 12 ليلًا</p>
+        <p>الجمعة: 1 ظهرًا – 1 ليلًا</p>
+        <h3>العنوان</h3>
+        <p>شارع الخليج، المبنى 12</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء العملاء -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section__title">ماذا يقول عملاؤنا</h2>
+      <div class="grid grid--3">
+        <blockquote class="review">"أفضل مجبوس جربته، الطعم يذكرني بأكل البيت."<cite>— أبو خالد ★★★★★</cite></blockquote>
+        <blockquote class="review">"الخدمة سريعة والمكان نظيف ومريح للعائلات."<cite>— أم سارة ★★★★★</cite></blockquote>
+        <blockquote class="review">"التوصيل وصل حار وفي الوقت. أنصح بالمشاوي."<cite>— فهد ★★★★★</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- الحجز -->
+  <section class="section section--alt" id="booking">
+    <div class="container booking">
+      <h2 class="section__title">احجز طاولتك الآن</h2>
+      <form id="bookingForm" class="form" novalidate>
+        <div class="form__row">
+          <label>الاسم<input type="text" name="name" required placeholder="اسمك الكامل"></label>
+          <label>رقم الهاتف<input type="tel" name="phone" required placeholder="مثال: 50000000" pattern="[0-9]{8,}"></label>
+        </div>
+        <div class="form__row">
+          <label>التاريخ<input type="date" name="date" required></label>
+          <label>عدد الأشخاص
+            <select name="guests" required>
+              <option value="">اختر</option>
+              <option>1-2</option><option>3-4</option><option>5-8</option><option>أكثر من 8</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit" class="btn btn--full">تأكيد الحجز</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> مطعم سُفرة — مشروع تجريبي لمعرض الأعمال</div>
+  </footer>
+
+  <!-- زر واتساب -->
+  <a href="#booking" class="whatsapp" aria-label="تواصل عبر واتساب">💬</a>
+
+  <script src="restaurant.js"></script>
+</body>
+</html>

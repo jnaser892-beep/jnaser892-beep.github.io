@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Developer Portfolio</title>
+  <meta name="description" content="Web developer building fast, responsive websites and landing pages for small businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="logo" data-fill="initials">YN</a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+        <button class="lang-btn" id="langBtn">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div>
+        <p class="status"><span class="pulse"></span><span data-i18n="hero.status">Available for new projects</span></p>
+        <h1><span data-i18n="hero.hi">Hi, I'm</span> <span class="grad" data-fill="name">Your Name</span></h1>
+        <h2 class="typed"><span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="lead" data-i18n="hero.lead">I build fast, mobile-friendly websites that help small businesses get more customers online.</p>
+        <div class="cta">
+          <a href="#work" class="btn" data-i18n="hero.cta1">View my work</a>
+          <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2">Let's talk</a>
+        </div>
+      </div>
+      <div class="code-card" aria-hidden="true">
+        <div class="code-card__bar"><i></i><i></i><i></i></div>
+<pre><code><span class="k">const</span> <span class="v">developer</span> = {
+  <span class="p">name</span>: <span class="s">"<span data-fill="name">Your Name</span>"</span>,
+  <span class="p">skills</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>, <span class="s">"WordPress"</span>],
+  <span class="p">languages</span>: [<span class="s">"Arabic"</span>, <span class="s">"English"</span>],
+  <span class="p">focus</span>: <span class="s">"fast &amp; responsive"</span>,
+  <span class="p">available</span>: <span class="k">true</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section" id="work">
+    <div class="container">
+      <h2 class="section__title" data-i18n="work.title">Selected work</h2>
+      <div class="work">
+        <a class="work__card" href="restaurant.html" target="_blank" rel="noopener">
+          <div class="work__thumb work__thumb--restaurant"><span>🍛</span></div>
+          <div class="work__body">
+            <h3 data-i18n="work.p1.title">Sufra Restaurant</h3>
+            <p data-i18n="work.p1.desc">Arabic (RTL) landing page with filterable menu, booking form and animations.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>RTL</li></ul>
+            <span class="work__link" data-i18n="work.view">View live →</span>
+          </div>
+        </a>
+        <a class="work__card" href="company.html" target="_blank" rel="noopener">
+          <div class="work__thumb work__thumb--company"><span>🏗️</span></div>
+          <div class="work__body">
+            <h3 data-i18n="work.p2.title">Northbeam Engineering</h3>
+            <p data-i18n="work.p2.desc">Corporate website with project gallery, testimonial slider, FAQ and contact form.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul>
+            <span class="work__link" data-i18n="work.view">View live →</span>
+          </div>
+        </a>
+        <div class="work__card work__card--soon">
+          <div class="work__thumb"><span>✨</span></div>
+          <div class="work__body">
+            <h3 data-i18n="work.p3.title">Your project here</h3>
+            <p data-i18n="work.p3.desc">I'm taking on new clients. Your website could be the next one on this list.</p>
+            <a href="#contact" class="work__link" data-i18n="work.p3.cta">Start a project →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+      <h2 class="section__title" data-i18n="services.title">Services &amp; starting prices</h2>
+      <div class="pricing">
+        <article class="plan">
+          <h3 data-i18n="services.s1.title">Landing Page</h3>
+          <p class="plan__price"><span data-i18n="services.from">from</span> <strong>$50</strong></p>
+          <ul>
+            <li data-i18n="services.s1.f1">One responsive page</li>
+            <li data-i18n="services.s1.f2">Contact / WhatsApp button</li>
+            <li data-i18n="services.s1.f3">Delivered in 3–5 days</li>
+          </ul>
+        </article>
+        <article class="plan plan--featured">
+          <span class="plan__badge" data-i18n="services.popular">Most popular</span>
+          <h3 data-i18n="services.s2.title">Business Website</h3>
+          <p class="plan__price"><span data-i18n="services.from">from</span> <strong>$150</strong></p>
+          <ul>
+            <li data-i18n="services.s2.f1">Up to 5 sections or pages</li>
+            <li data-i18n="services.s2.f2">Arabic, English or both</li>
+            <li data-i18n="services.s2.f3">Basic SEO setup</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3 data-i18n="services.s3.title">Fixes &amp; Updates</h3>
+          <p class="plan__price"><span data-i18n="services.from">from</span> <strong>$20</strong></p>
+          <ul>
+            <li data-i18n="services.s3.f1">Bug fixes and layout issues</li>
+            <li data-i18n="services.s3.f2">Mobile responsiveness</li>
+            <li data-i18n="services.s3.f3">Content and design updates</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div>
+        <h2 class="section__title section__title--start" data-i18n="about.title">About me</h2>
+        <p data-i18n="about.p1">I'm a web developer focused on clean, fast websites for small businesses, restaurants, clinics and startups.</p>
+        <p data-i18n="about.p2">I care about clear communication, honest timelines and delivering work that looks great on every phone.</p>
+      </div>
+      <div class="skills" id="skills">
+        <div class="skill"><span>HTML &amp; CSS</span><div class="bar"><i style="--w:85%"></i></div></div>
+        <div class="skill"><span>JavaScript</span><div class="bar"><i style="--w:65%"></i></div></div>
+        <div class="skill"><span>WordPress</span><div class="bar"><i style="--w:60%"></i></div></div>
+        <div class="skill"><span data-i18n="about.rtl">Arabic / RTL sites</span><div class="bar"><i style="--w:85%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="contact">
+    <div class="container contact">
+      <h2 class="section__title" data-i18n="contact.title">Have a project in mind?</h2>
+      <p class="lead center" data-i18n="contact.lead">Send me a message and I'll reply within 24 hours with a plan and a price.</p>
+      <div class="contact__btns">
+        <a class="btn" id="waLink" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn btn--ghost" id="mailLink">✉️ Email</a>
+        <button class="btn btn--ghost" id="copyBtn" data-i18n="contact.copy">Copy email</button>
+      </div>
+      <p class="copy-msg" id="copyMsg" role="status"></p>
+      <div class="socials">
+        <a id="githubLink" target="_blank" rel="noopener">GitHub</a>
+        <a id="linkedinLink" target="_blank" rel="noopener">LinkedIn</a>
+        <a id="upworkLink" target="_blank" rel="noopener">Upwork</a>
+        <a id="khamsatLink" target="_blank" rel="noopener">Khamsat</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> <span data-fill="name">Your Name</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northbeam Engineering | Building What Lasts</title>
+  <meta name="description" content="Northbeam Engineering - design, construction management and facility maintenance for commercial projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="company.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="logo"><span class="logo__mark">N</span>Northbeam</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn--small">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <p class="eyebrow">Engineering &amp; Construction</p>
+      <h1>We build spaces<br>that <em>work</em> for decades.</h1>
+      <p class="hero__lead">From first sketch to final handover, Northbeam delivers commercial buildings on time, on budget and built to last.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn">Start your project</a>
+        <a href="#projects" class="btn btn--light">See our work →</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="stats" id="stats">
+        <div class="stat"><strong data-count="240">0</strong><span>Projects delivered</span></div>
+        <div class="stat"><strong data-count="98" data-suffix="%">0</strong><span>On-time completion</span></div>
+        <div class="stat"><strong data-count="85">0</strong><span>Engineers &amp; staff</span></div>
+        <div class="stat"><strong data-count="12">0</strong><span>Industry awards</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">What we do</p>
+        <h2>Services built around your project</h2>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="service__icon">📐</div>
+          <h3>Architectural Design</h3>
+          <p>Concept, 3D visualization and full construction drawings that balance cost and quality.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">🏗️</div>
+          <h3>Construction Management</h3>
+          <p>One team managing contractors, schedules and budgets with weekly progress reports.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">⚡</div>
+          <h3>MEP Engineering</h3>
+          <p>Mechanical, electrical and plumbing systems designed for efficiency and easy maintenance.</p>
+        </article>
+        <article class="service">
+          <div class="service__icon">🛠️</div>
+          <h3>Facility Maintenance</h3>
+          <p>Preventive maintenance plans and 24/7 emergency support after handover.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section--dark" id="projects">
+    <div class="container">
+      <div class="section__head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Recent projects</h2>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="office">Office</button>
+        <button class="filter" data-filter="retail">Retail</button>
+        <button class="filter" data-filter="health">Healthcare</button>
+      </div>
+      <div class="projects" id="projectGrid">
+        <article class="project" data-cat="office" style="--c1:#1e3a8a;--c2:#3b82f6">
+          <div class="project__body"><span>Office · 2025</span><h3>Harbor View Tower</h3><p>22-floor office tower, LEED Gold</p></div>
+        </article>
+        <article class="project" data-cat="retail" style="--c1:#7c2d12;--c2:#f97316">
+          <div class="project__body"><span>Retail · 2024</span><h3>Palm Court Mall</h3><p>45,000 m² shopping center renovation</p></div>
+        </article>
+        <article class="project" data-cat="health" style="--c1:#065f46;--c2:#10b981">
+          <div class="project__body"><span>Healthcare · 2025</span><h3>Riverside Clinic</h3><p>Outpatient clinic with 40 exam rooms</p></div>
+        </article>
+        <article class="project" data-cat="office" style="--c1:#3730a3;--c2:#a78bfa">
+          <div class="project__body"><span>Office · 2023</span><h3>Atlas Business Park</h3><p>Campus of 4 low-rise office buildings</p></div>
+        </article>
+        <article class="project" data-cat="retail" style="--c1:#831843;--c2:#ec4899">
+          <div class="project__body"><span>Retail · 2023</span><h3>Marina Walk</h3><p>Waterfront retail and dining strip</p></div>
+        </article>
+        <article class="project" data-cat="health" style="--c1:#164e63;--c2:#22d3ee">
+          <div class="project__body"><span>Healthcare · 2024</span><h3>Cedar Medical Lab</h3><p>Diagnostic lab with clean-room fit-out</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About + Testimonials -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div>
+        <p class="eyebrow">Why Northbeam</p>
+        <h2>One accountable team, start to finish.</h2>
+        <ul class="checks">
+          <li>Fixed-price proposals with no hidden costs</li>
+          <li>A dedicated project manager on every job</li>
+          <li>Live progress dashboard for every client</li>
+          <li>5-year workmanship warranty</li>
+        </ul>
+      </div>
+      <div class="slider" id="slider" aria-live="polite">
+        <div class="slider__track" id="sliderTrack">
+          <blockquote class="slide">
+            <p>"Northbeam finished our headquarters two weeks early and under budget. Their weekly reports made everything transparent."</p>
+            <cite><strong>Sarah M.</strong> Operations Director</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>"The MEP design cut our energy bill by almost a third. Professional team from day one."</p>
+            <cite><strong>Omar K.</strong> Facilities Manager</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>"They handled the renovation while our mall stayed open. Zero complaints from tenants."</p>
+            <cite><strong>Laila H.</strong> Property Owner</cite>
+          </blockquote>
+        </div>
+        <div class="slider__controls">
+          <button id="prev" aria-label="Previous testimonial">←</button>
+          <div class="dots" id="dots"></div>
+          <button id="next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container faq">
+      <div class="section__head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions</h2>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">How long does a typical project take?<span>+</span></button>
+          <div class="acc__a"><p>Small fit-outs take 6–10 weeks. New commercial buildings usually take 12–24 months depending on size and permits.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">Do you handle permits and approvals?<span>+</span></button>
+          <div class="acc__a"><p>Yes. Our team prepares all drawings and submissions and follows up with the authorities until approval.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">Can I see progress during construction?<span>+</span></button>
+          <div class="acc__a"><p>Every client gets access to a live dashboard with photos, schedule and budget updates every week.</p></div>
+        </div>
+        <div class="acc">
+          <button class="acc__q" aria-expanded="false">What does the warranty cover?<span>+</span></button>
+          <div class="acc__a"><p>Our 5-year warranty covers workmanship and installation defects. Equipment is covered by the manufacturer's warranty.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Tell us about your project</h2>
+        <p class="muted">We reply to every request within one business day with next steps and a rough estimate.</p>
+        <ul class="contact__info">
+          <li>📍 100 Industrial Ave, Suite 4</li>
+          <li>📞 +000 0000 0000</li>
+          <li>✉️ hello@northbeam.example</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label>Full name<input name="name" required minlength="2"></label>
+        <label>Work email<input name="email" type="email" required></label>
+        <label>Project type
+          <select name="type" required>
+            <option value="">Select one</option>
+            <option>New building</option>
+            <option>Renovation / fit-out</option>
+            <option>MEP design</option>
+            <option>Maintenance contract</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="4" required minlength="10" placeholder="Location, size, timeline..."></textarea></label>
+        <button class="btn btn--full" type="submit">Send request</button>
+        <p class="form__msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Northbeam Engineering — portfolio demo project</span>
+      <a href="#">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="company.js"></script>
+</body>
+</html>
