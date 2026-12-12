@@ -7,8 +7,8 @@ const PROFILE = {
   whatsapp: "96594447121",          // رقمك بالصيغة الدولية بدون + أو أصفار في البداية
   github: "https://github.com/jnaser892-beep",
   linkedin: "",                     // اتركه فارغًا ليختفي الرابط من الموقع
-  upwork: "",
-  khamsat: ""
+  upwork: "https://www.upwork.com/freelancers/~016243fa2b7a9da031",
+  khamsat: "https://khamsat.com/user/abdulrahman_wahab"
 };
 
 /* ---------- Translations ---------- */
